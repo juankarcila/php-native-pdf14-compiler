@@ -1,0 +1,44 @@
+{
+    "name": "juankarcila/php-native-pdf14-compiler",
+    "description": "Zero-dependency raw binary %PDF-1.4 compiler in pure PHP 8.2+ (PSR-4) with automatic pagination, WinAnsiEncoding transliteration, Standard-14 Type1 fonts, FlateDecode compression, and exact byte-offset xref tables.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php8",
+        "pdf",
+        "pdf-1.4",
+        "binary-compiler",
+        "zero-dependency",
+        "psr-4",
+        "phpunit"
+    ],
+    "authors": [
+        {
+            "name": "Juan Camilo Arcila",
+            "homepage": "https://studiodigital.co"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NativePdf\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NativePdf\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "find src tests -name '*.php' -exec php -l {} +"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
